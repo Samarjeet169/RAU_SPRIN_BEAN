@@ -20,8 +20,8 @@ public class SPringBootCOmponentScanApplication {
 		 * Object obj1= ac.getBean("productInfo"); System.out.println(obj1);
 		 */
 		//
-		Object obj1= ac.getBean("product");
-		System.out.println(obj1);
+	Object obj1 = ac.getBean("productInfo");
+	System.out.println("Product information from Feature 2: " + obj1);
 	}
 
 }
